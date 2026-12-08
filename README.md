@@ -27,6 +27,10 @@ The dashboard covers customer demographics, account performance, transaction act
 | DAX | Measures and calculated columns |
 | Data Modelling | Relationships and analytical model |
 
+## Live Link
+
+`https://app.powerbi.com/groups/me/reports/76c0492a-5d8d-4573-ac79-9c8e6c3661d6/41c57bc7dea195dccab8?experience=power-bi`
+
 ## Database Structure
 
 The project uses eight banking tables:
